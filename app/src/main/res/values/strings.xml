@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhoneTrackpad</string>
+    <string name="hid_notification_channel">HID Session</string>
+    <string name="hid_notification_title">Trackpad active</string>
+    <string name="hid_notification_text">Acting as Bluetooth HID peripheral</string>
+    <string name="hid_notification_idle">Bluetooth HID ready</string>
+</resources>
